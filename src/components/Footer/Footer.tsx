@@ -109,7 +109,7 @@ export default function Footer() {
             © Simisola Orunsolu 2026
           </p>
           <p className="text-white/50 text-[14px] font-light tracking-wide mt-1">
-            Designed by Simi, developed by <a href="https://japhethjerry.space" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline decoration-white/30 underline-offset-2">Japheth</a>.
+            Designed by Simi, developed by <a href="https://yafetport.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline decoration-white/30 underline-offset-2">Japheth</a>.
           </p>
         </div>
 
